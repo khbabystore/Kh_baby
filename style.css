@@ -41,3 +41,12 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 #modalColors{margin:12px 0 16px}
 #modalColors>label{display:block;margin-bottom:8px;font-weight:700}
 #addFromModal:disabled{opacity:1;background:#777;color:#fff;cursor:not-allowed;border-color:#777}
+
+
+/* Quantity selectors */
+.quantity-control{display:inline-flex;align-items:center;gap:14px;margin-top:8px;border:1px solid var(--line);border-radius:12px;padding:5px 9px;background:#fff}
+.quantity-control button{width:30px;height:30px;border:0;border-radius:8px;background:#f7f1e5;color:#806326;font-size:20px;line-height:1;cursor:pointer}
+.quantity-control strong{min-width:20px;text-align:center;font-size:15px}
+.cart-quantity{margin-top:8px}
+#modalQuantity{margin:8px 0 18px}
+#modalQuantity label{margin-top:12px}

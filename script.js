@@ -10,7 +10,7 @@ const products = [
 {id:9,name:"ترنج دبدوب بجيب",subtitle:"ترنج بيبي ميلتون قطن 100%",price:400,color:"زيتي - بني - كحلي",colors:["زيتي","بني","كحلي"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/winter-bear-olive.jpg","assets/winter-bear-brown.jpg","assets/winter-bear-navy.jpg"],soldOut:true},
 {id:10,name:"ترنج ماشروم كشكشة",subtitle:"ترنج ميلتون قطن 100%",price:400,color:"أحمر - لافندر - سيمون",colors:["أحمر","لافندر","سيمون"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/winter-mushroom-red.jpg","assets/winter-mushroom-lavender.jpg","assets/winter-mushroom-simon.jpg"],soldOut:true}
 ];
-let cart=JSON.parse(localStorage.getItem("khbaby-cart")||"[]"), selectedProduct=null, selectedSize=null, selectedColor=null;
+let cart=JSON.parse(localStorage.getItem("khbaby-cart")||"[]").map(item=>({...item, quantity:Math.max(1,Number(item.quantity)||1)})), selectedProduct=null, selectedSize=null, selectedColor=null, selectedQuantity=1;
 const $=s=>document.querySelector(s);
 function money(n){return n.toLocaleString("ar-EG")+" ج.م"}
 function renderProducts(){
@@ -49,12 +49,12 @@ function renderFeaturedProducts(){
 }
 
 function openProduct(id){
- selectedProduct=products.find(p=>p.id===id); selectedSize=null; selectedColor=selectedProduct.colors ? selectedProduct.colors[0] : null;
+ selectedProduct=products.find(p=>p.id===id); selectedSize=null; selectedQuantity=1; selectedColor=selectedProduct.colors ? selectedProduct.colors[0] : null;
  if(typeof fbq==="function") fbq('track','ViewContent',{
    content_ids:[String(selectedProduct.id)],
    content_name:selectedProduct.name,
    content_type:'product',
-   value:selectedProduct.price,
+   value:selectedProduct.price*selectedQuantity,
    currency:'EGP'
  });
  $("#modalGallery").innerHTML=selectedProduct.images.map((img,i)=>`<img src="${img}" alt="${selectedProduct.name} - ${selectedProduct.colors ? selectedProduct.colors[i] : `صورة ${i+1}`}">`).join("");
@@ -62,26 +62,31 @@ function openProduct(id){
  $("#modalColors").innerHTML=selectedProduct.colors ? `<label>اختاري اللون</label><div class="sizes">${selectedProduct.colors.map((c,i)=>`<button class="size color-choice ${i===0?"active":""}" onclick="chooseColor(this,'${c}',${i})">${c}</button>`).join("")}</div>` : "";
  $("#modalPrice").innerHTML=`${selectedProduct.originalPrice ? `<del>${money(selectedProduct.originalPrice)}</del> ` : ""}<strong>${money(selectedProduct.price)}</strong>`;
  $("#modalSizes").innerHTML=selectedProduct.sizes.map(s=>`<button class="size" onclick="chooseSize(this,'${s}')">${s}</button>`).join("");
+ let quantityBox=document.getElementById("modalQuantity");
+ if(!quantityBox){quantityBox=document.createElement("div");quantityBox.id="modalQuantity";$("#modalSizes").after(quantityBox);}
+ quantityBox.innerHTML=`<label>الكمية</label><div class="quantity-control"><button type="button" onclick="changeModalQuantity(-1)">−</button><strong id="selectedQuantity">1</strong><button type="button" onclick="changeModalQuantity(1)">+</button></div>`;
  $("#addFromModal").disabled=!!selectedProduct.soldOut; $("#addFromModal").textContent=selectedProduct.soldOut ? "نفد من المخزون — قريباً" : "أضف للسلة";
  $("#productModal").classList.add("show"); $("#productModal").setAttribute("aria-hidden","false");
 }
+function changeModalQuantity(delta){selectedQuantity=Math.max(1,selectedQuantity+delta);const el=$("#selectedQuantity");if(el)el.textContent=selectedQuantity}
+function changeCartQuantity(index,delta){cart[index].quantity=Math.max(1,(Number(cart[index].quantity)||1)+delta);saveCart()}
 function chooseSize(btn,size){selectedSize=size;btn.parentElement.querySelectorAll(".size").forEach(x=>x.classList.remove("active"));btn.classList.add("active")}
 function chooseColor(btn,color,index){selectedColor=color;btn.parentElement.querySelectorAll(".size").forEach(x=>x.classList.remove("active"));btn.classList.add("active");const gallery=document.querySelectorAll("#modalGallery img");if(gallery[index])gallery[index].scrollIntoView({behavior:"smooth",block:"nearest",inline:"center"})}
-$("#addFromModal").onclick=()=>{if(selectedProduct.soldOut)return;if(!selectedSize)return alert("من فضلك اختار المقاس");cart.push({productId:selectedProduct.id,size:selectedSize,color:selectedColor});
+$("#addFromModal").onclick=()=>{if(selectedProduct.soldOut)return;if(!selectedSize)return alert("من فضلك اختار المقاس");cart.push({productId:selectedProduct.id,size:selectedSize,color:selectedColor,quantity:selectedQuantity});
  if(typeof fbq==="function") fbq('track','AddToCart',{
    content_ids:[String(selectedProduct.id)],
    content_name:selectedProduct.name,
    content_type:'product',
-   value:selectedProduct.price,
+   value:selectedProduct.price*selectedQuantity,
    currency:'EGP'
  });
  saveCart();closeProduct();openCart()}
 function saveCart(){localStorage.setItem("khbaby-cart",JSON.stringify(cart));renderCart()}
 function renderCart(){
- $("#cartCount").textContent=cart.length;
+ $("#cartCount").textContent=cart.reduce((sum,item)=>sum+(Number(item.quantity)||1),0);
  if(!cart.length){$("#cartItems").innerHTML='<div style="padding:40px 5px;text-align:center;color:#75818a">السلة فارغة حاليًا 🩵</div>';$(`#cartTotal`).textContent=money(0);return}
  let total=0;
- $("#cartItems").innerHTML=cart.map((item,i)=>{let p=products.find(x=>x.id===item.productId);total+=p.price;return `<div class="cart-item"><img src="${p.images[0]}" alt=""><div><h4>${p.name}</h4><small>${item.color ? `اللون: ${item.color}<br>` : ""}المقاس: ${item.size}<br>${p.originalPrice ? `<del>${money(p.originalPrice)}</del> ` : ""}${money(p.price)}</small></div><button class="remove" onclick="removeItem(${i})">حذف</button></div>`}).join("");
+ $("#cartItems").innerHTML=cart.map((item,i)=>{let p=products.find(x=>x.id===item.productId);const qty=Number(item.quantity)||1;total+=p.price*qty;return `<div class="cart-item"><img src="${p.images[0]}" alt=""><div><h4>${p.name}</h4><small>${item.color ? `اللون: ${item.color}<br>` : ""}المقاس: ${item.size}<br>سعر القطعة: ${money(p.price)}<br>الإجمالي: ${money(p.price*qty)}</small><div class="quantity-control cart-quantity"><button type="button" onclick="changeCartQuantity(${i},-1)">−</button><strong>${qty}</strong><button type="button" onclick="changeCartQuantity(${i},1)">+</button></div></div><button class="remove" onclick="removeItem(${i})">حذف</button></div>`}).join("");
  $("#cartTotal").textContent=money(total)
 }
 function removeItem(i){cart.splice(i,1);saveCart()}
@@ -93,18 +98,18 @@ document.querySelector("[data-close]").onclick=closeProduct;
 $("#checkout").onclick=()=>{
  if(!cart.length)return alert("السلة فارغة");
  if(typeof fbq==="function") {
-   const checkoutValue=cart.reduce((sum,item)=>sum+products.find(p=>p.id===item.productId).price,0);
+   const checkoutValue=cart.reduce((sum,item)=>sum+products.find(p=>p.id===item.productId).price*(Number(item.quantity)||1),0);
    fbq('track','InitiateCheckout',{
      content_ids:cart.map(item=>String(item.productId)),
      content_type:'product',
-     num_items:cart.length,
+     num_items:cart.reduce((sum,item)=>sum+(Number(item.quantity)||1),0),
      value:checkoutValue,
      currency:'EGP'
    });
  }
  let lines=["مرحبًا KH Baby 👋","أريد تأكيد الطلب:",""];
- cart.forEach((item,i)=>{let p=products.find(x=>x.id===item.productId);lines.push(`${i+1}. ${p.name} — ${item.color ? `اللون ${item.color} — ` : ""}المقاس ${item.size} — ${money(p.price)}`)});
- let total=cart.reduce((s,item)=>s+products.find(p=>p.id===item.productId).price,0);
+ cart.forEach((item,i)=>{let p=products.find(x=>x.id===item.productId);lines.push(`${i+1}. ${p.name} — ${item.color ? `اللون ${item.color} — ` : ""}المقاس ${item.size} — الكمية ${Number(item.quantity)||1} — سعر القطعة ${money(p.price)} — الإجمالي ${money(p.price*(Number(item.quantity)||1))}`)});
+ let total=cart.reduce((s,item)=>s+products.find(p=>p.id===item.productId).price*(Number(item.quantity)||1),0);
  lines.push("",`الإجمالي: ${money(total)}`,"","الاسم:","المحافظة:","العنوان:","رقم الهاتف:");
  location.href="https://wa.me/201275472977?text="+encodeURIComponent(lines.join("\n"));
 };
