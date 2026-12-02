@@ -75,7 +75,7 @@
     "id": 5,
     "name": "سلوبت فرو أحمر دبدوب",
     "subtitle": "سلوبت فرو ناعم بتطريز الدب الأنيق",
-    "price": 350,
+    "price": 280,
     "color": "أحمر",
     "sizes": [
       "0-6 شهور",
@@ -86,13 +86,14 @@
     "images": [
       "assets/product-5-1.jpg",
       "assets/product-5-2.jpg"
-    ]
+    ],
+    "originalPrice": 350
   },
   {
     "id": 6,
     "name": "سلوبت فرو أحمر رجل الثلج",
     "subtitle": "سلوبت فرو ناعم بتطريز رجل الثلج",
-    "price": 350,
+    "price": 280,
     "color": "أحمر",
     "sizes": [
       "0-6 شهور",
@@ -103,13 +104,14 @@
     "images": [
       "assets/product-6-1.jpg",
       "assets/product-6-2.jpg"
-    ]
+    ],
+    "originalPrice": 350
   },
   {
     "id": 7,
     "name": "سلوبت فرو بينك النجمة",
     "subtitle": "سلوبت فرو ناعم بشكل نجمة رقيق",
-    "price": 300,
+    "price": 240,
     "color": "بينك",
     "sizes": [
       "0-6 شهور",
@@ -119,13 +121,14 @@
     "images": [
       "assets/product-7-1.jpg",
       "assets/product-7-2.jpg"
-    ]
+    ],
+    "originalPrice": 300
   },
   {
     "id": 8,
     "name": "سلوبت فرو بيبي بلو النجمة",
     "subtitle": "سلوبت فرو ناعم بشكل نجمة رقيق",
-    "price": 300,
+    "price": 240,
     "color": "بيبي بلو",
     "sizes": [
       "0-6 شهور",
@@ -135,13 +138,14 @@
     "images": [
       "assets/product-8-1.jpg",
       "assets/product-8-2.jpg"
-    ]
+    ],
+    "originalPrice": 300
   },
   {
     "id": 9,
     "name": "ترنج دبدوب بجيب",
     "subtitle": "ترنج بيبي ميلتون قطن 100%",
-    "price": 400,
+    "price": 320,
     "color": "زيتي - بني - كحلي",
     "colors": [
       "زيتي",
@@ -159,13 +163,14 @@
       "assets/winter-bear-brown.jpg",
       "assets/winter-bear-navy.jpg"
     ],
-    "soldOut": true
+    "soldOut": true,
+    "originalPrice": 400
   },
   {
     "id": 10,
     "name": "ترنج ماشروم كشكشة",
     "subtitle": "ترنج ميلتون قطن 100%",
-    "price": 400,
+    "price": 320,
     "color": "أحمر - لافندر - سيمون",
     "colors": [
       "أحمر",
@@ -183,13 +188,14 @@
       "assets/winter-mushroom-lavender.jpg",
       "assets/winter-mushroom-simon.jpg"
     ],
-    "soldOut": true
+    "soldOut": true,
+    "originalPrice": 400
   },
   {
     "id": 11,
     "name": "سلوبت فرو الأرنب",
     "subtitle": "سلوبت فرو ناعم بتطريزة الأرنب",
-    "price": 350,
+    "price": 280,
     "color": "أبيض - بيبي بلو - بيبي بينك",
     "colors": [
       "أبيض",
@@ -223,13 +229,14 @@
         "assets/bunny-pink-front.jpg",
         "assets/bunny-pink-back.jpg"
       ]
-    }
+    },
+    "originalPrice": 350
   },
   {
     "id": 12,
     "name": "سلوبت فرو الدبدوب",
     "subtitle": "سلوبت فرو ناعم بتطريزة الدبدوب",
-    "price": 350,
+    "price": 280,
     "color": "أبيض - بيبي بلو - بيبي بينك",
     "colors": [
       "أبيض",
@@ -263,6 +270,7 @@
         "assets/teddy-pink-front.jpg",
         "assets/teddy-pink-back.jpg"
       ]
-    }
+    },
+    "originalPrice": 350
   }
 ]

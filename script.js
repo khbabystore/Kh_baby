@@ -3,14 +3,14 @@ const products = [
 {id:2,name:"سلوبت جبردين شورت BEA",subtitle:"سلوبت شورت + اندر شيرت",price:350,originalPrice:450,color:"كريمي",sizes:["2 سنوات", "3 سنوات", "4 سنوات"],images:["assets/product-2-1.jpg", "assets/product-2-2.jpg"]},
 {id:3,name:"سلوبت جبردين سنابل",subtitle:"سلوبت طويل + اندر شيرت",price:400,originalPrice:500,color:"كريمي",sizes:["2 سنوات", "3 سنوات", "4 سنوات"],images:["assets/product-3-1.jpg", "assets/product-3-2.jpg"]},
 {id:4,name:"سلوبت جبردين الحيوانات اللطيفة",subtitle:"سلوبت طويل + اندر شيرت",price:400,originalPrice:500,color:"كريمي",sizes:["2 سنوات", "3 سنوات", "4 سنوات"],images:["assets/product-4-1.jpg", "assets/product-4-2.jpg"]},
-{id:5,name:"سلوبت فرو أحمر دبدوب",subtitle:"سلوبت فرو ناعم بتطريز الدب الأنيق",price:350,color:"أحمر",sizes:["0-6 شهور", "6-12 شهر", "12-24 شهر"],images:["assets/product-5-1.jpg", "assets/product-5-2.jpg"]},
-{id:6,name:"سلوبت فرو أحمر رجل الثلج",subtitle:"سلوبت فرو ناعم بتطريز رجل الثلج",price:350,color:"أحمر",sizes:["0-6 شهور", "6-12 شهر", "12-24 شهر"],images:["assets/product-6-1.jpg", "assets/product-6-2.jpg"]},
-{id:7,name:"سلوبت فرو بينك النجمة",subtitle:"سلوبت فرو ناعم بشكل نجمة رقيق",price:300,color:"بينك",sizes:["0-6 شهور", "6-12 شهر"],images:["assets/product-7-1.jpg", "assets/product-7-2.jpg"]},
-{id:8,name:"سلوبت فرو بيبي بلو النجمة",subtitle:"سلوبت فرو ناعم بشكل نجمة رقيق",price:300,color:"بيبي بلو",sizes:["0-6 شهور", "6-12 شهر"],images:["assets/product-8-1.jpg", "assets/product-8-2.jpg"]},
-{id:9,name:"ترنج دبدوب بجيب",subtitle:"ترنج بيبي ميلتون قطن 100%",price:400,color:"زيتي - بني - كحلي",colors:["زيتي","بني","كحلي"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/winter-bear-olive.jpg","assets/winter-bear-brown.jpg","assets/winter-bear-navy.jpg"],soldOut:true},
-{id:10,name:"ترنج ماشروم كشكشة",subtitle:"ترنج ميلتون قطن 100%",price:400,color:"أحمر - لافندر - سيمون",colors:["أحمر","لافندر","سيمون"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/winter-mushroom-red.jpg","assets/winter-mushroom-lavender.jpg","assets/winter-mushroom-simon.jpg"],soldOut:true},
-{id:11,name:"سلوبت فرو الأرنب",subtitle:"سلوبت فرو ناعم بتطريزة الأرنب",price:350,color:"أبيض - بيبي بلو - بيبي بينك",colors:["أبيض","بيبي بلو","بيبي بينك"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/bunny-white-combo.jpg","assets/bunny-white-front.jpg","assets/bunny-white-back.jpg"],colorImages:{"أبيض":["assets/bunny-white-combo.jpg","assets/bunny-white-front.jpg","assets/bunny-white-back.jpg"],"بيبي بلو":["assets/bunny-blue-combo.jpg","assets/bunny-blue-front.jpg","assets/bunny-blue-back.jpg"],"بيبي بينك":["assets/bunny-pink-combo.jpg","assets/bunny-pink-front.jpg","assets/bunny-pink-back.jpg"]}},
-{id:12,name:"سلوبت فرو الدبدوب",subtitle:"سلوبت فرو ناعم بتطريزة الدبدوب",price:350,color:"أبيض - بيبي بلو - بيبي بينك",colors:["أبيض","بيبي بلو","بيبي بينك"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/teddy-white-combo.jpg","assets/teddy-white-front.jpg","assets/teddy-white-back.jpg"],colorImages:{"أبيض":["assets/teddy-white-combo.jpg","assets/teddy-white-front.jpg","assets/teddy-white-back.jpg"],"بيبي بلو":["assets/teddy-blue-combo.jpg","assets/teddy-blue-front.jpg","assets/teddy-blue-back.jpg"],"بيبي بينك":["assets/teddy-pink-combo.jpg","assets/teddy-pink-front.jpg","assets/teddy-pink-back.jpg"]}}
+{id:5,name:"سلوبت فرو أحمر دبدوب",subtitle:"سلوبت فرو ناعم بتطريز الدب الأنيق",price:280,originalPrice:350,color:"أحمر",sizes:["0-6 شهور", "6-12 شهر", "12-24 شهر"],images:["assets/product-5-1.jpg", "assets/product-5-2.jpg"]},
+{id:6,name:"سلوبت فرو أحمر رجل الثلج",subtitle:"سلوبت فرو ناعم بتطريز رجل الثلج",price:280,originalPrice:350,color:"أحمر",sizes:["0-6 شهور", "6-12 شهر", "12-24 شهر"],images:["assets/product-6-1.jpg", "assets/product-6-2.jpg"]},
+{id:7,name:"سلوبت فرو بينك النجمة",subtitle:"سلوبت فرو ناعم بشكل نجمة رقيق",price:240,originalPrice:300,color:"بينك",sizes:["0-6 شهور", "6-12 شهر"],images:["assets/product-7-1.jpg", "assets/product-7-2.jpg"]},
+{id:8,name:"سلوبت فرو بيبي بلو النجمة",subtitle:"سلوبت فرو ناعم بشكل نجمة رقيق",price:240,originalPrice:300,color:"بيبي بلو",sizes:["0-6 شهور", "6-12 شهر"],images:["assets/product-8-1.jpg", "assets/product-8-2.jpg"]},
+{id:9,name:"ترنج دبدوب بجيب",subtitle:"ترنج بيبي ميلتون قطن 100%",price:320,originalPrice:400,color:"زيتي - بني - كحلي",colors:["زيتي","بني","كحلي"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/winter-bear-olive.jpg","assets/winter-bear-brown.jpg","assets/winter-bear-navy.jpg"],soldOut:true},
+{id:10,name:"ترنج ماشروم كشكشة",subtitle:"ترنج ميلتون قطن 100%",price:320,originalPrice:400,color:"أحمر - لافندر - سيمون",colors:["أحمر","لافندر","سيمون"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/winter-mushroom-red.jpg","assets/winter-mushroom-lavender.jpg","assets/winter-mushroom-simon.jpg"],soldOut:true},
+{id:11,name:"سلوبت فرو الأرنب",subtitle:"سلوبت فرو ناعم بتطريزة الأرنب",price:280,originalPrice:350,color:"أبيض - بيبي بلو - بيبي بينك",colors:["أبيض","بيبي بلو","بيبي بينك"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/bunny-white-combo.jpg","assets/bunny-white-front.jpg","assets/bunny-white-back.jpg"],colorImages:{"أبيض":["assets/bunny-white-combo.jpg","assets/bunny-white-front.jpg","assets/bunny-white-back.jpg"],"بيبي بلو":["assets/bunny-blue-combo.jpg","assets/bunny-blue-front.jpg","assets/bunny-blue-back.jpg"],"بيبي بينك":["assets/bunny-pink-combo.jpg","assets/bunny-pink-front.jpg","assets/bunny-pink-back.jpg"]}},
+{id:12,name:"سلوبت فرو الدبدوب",subtitle:"سلوبت فرو ناعم بتطريزة الدبدوب",price:280,originalPrice:350,color:"أبيض - بيبي بلو - بيبي بينك",colors:["أبيض","بيبي بلو","بيبي بينك"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/teddy-white-combo.jpg","assets/teddy-white-front.jpg","assets/teddy-white-back.jpg"],colorImages:{"أبيض":["assets/teddy-white-combo.jpg","assets/teddy-white-front.jpg","assets/teddy-white-back.jpg"],"بيبي بلو":["assets/teddy-blue-combo.jpg","assets/teddy-blue-front.jpg","assets/teddy-blue-back.jpg"],"بيبي بينك":["assets/teddy-pink-combo.jpg","assets/teddy-pink-front.jpg","assets/teddy-pink-back.jpg"]}}
 ];
 let cart=JSON.parse(localStorage.getItem("khbaby-cart")||"[]").map(item=>({...item, quantity:Math.max(1,Number(item.quantity)||1)})), selectedProduct=null, selectedSize=null, selectedColor=null, selectedQuantity=1;
 const $=s=>document.querySelector(s);
@@ -23,7 +23,7 @@ function renderProducts(){
  const countLabel=document.querySelector(".count-label");
  if(countLabel && collection) countLabel.textContent=`${visibleProducts.length} منتجات`;
  grid.innerHTML=visibleProducts.map(p=>`<article class="product">
-<img src="${p.images[0]}" alt="${p.name}">
+${p.id>=5 && p.originalPrice ? `<span class="sale-badge">SALE 20% OFF</span>` : ""}<img src="${p.images[0]}" alt="${p.name}">
 <div class="pbody"><h3>${p.name}</h3><p>${p.subtitle} • ${p.color}</p><div class="pfoot"><span class="price">${p.originalPrice ? `<del>${money(p.originalPrice)}</del> ` : ""}${money(p.price)}</span><button class="view" onclick="openProduct(${p.id})">التفاصيل</button></div></div></article>`).join("");
 }
 function renderFeaturedProducts(){
@@ -31,7 +31,7 @@ function renderFeaturedProducts(){
  const scroller=$("#featuredScroller");
  if(!track || !scroller) return;
  track.innerHTML=products.map(p=>`<article class="product featured-product">
-<img src="${p.images[0]}" alt="${p.name}" loading="lazy">
+${p.id>=5 && p.originalPrice ? `<span class="sale-badge">SALE 20% OFF</span>` : ""}<img src="${p.images[0]}" alt="${p.name}" loading="lazy">
 <div class="pbody"><h3>${p.name}</h3><p>${p.subtitle} • ${p.color}</p><div class="pfoot"><span class="price">${p.originalPrice ? `<del>${money(p.originalPrice)}</del> ` : ""}${money(p.price)}</span><button class="view" onclick="openProduct(${p.id})">التفاصيل</button></div></div></article>`).join("");
  let autoTimer=null;
  const pause=()=>{if(autoTimer){clearInterval(autoTimer);autoTimer=null;}};
