@@ -13,8 +13,6 @@ const products = [
 {id:12,name:"سلوبت فرو الدبدوب",subtitle:"سلوبت فرو ناعم بتطريزة الدبدوب",price:280,originalPrice:350,color:"أبيض - بيبي بلو - بيبي بينك",colors:["أبيض","بيبي بلو","بيبي بينك"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/teddy-white-combo.jpg","assets/teddy-white-front.jpg","assets/teddy-white-back.jpg"],colorImages:{"أبيض":["assets/teddy-white-combo.jpg","assets/teddy-white-front.jpg","assets/teddy-white-back.jpg"],"بيبي بلو":["assets/teddy-blue-combo.jpg","assets/teddy-blue-front.jpg","assets/teddy-blue-back.jpg"],"بيبي بينك":["assets/teddy-pink-combo.jpg","assets/teddy-pink-front.jpg","assets/teddy-pink-back.jpg"]}}
 ];
 let cart=JSON.parse(localStorage.getItem("khbaby-cart")||"[]").map(item=>({...item, quantity:Math.max(1,Number(item.quantity)||1)})), selectedProduct=null, selectedSize=null, selectedColor=null, selectedQuantity=1;
-const shippingRates={"القاهرة":80,"الجيزة":80,"الإسكندرية":95,"القليوبية":95,"المنوفية":95,"الغربية":95,"الدقهلية":95,"كفر الشيخ":95,"الشرقية":95,"البحيرة":95,"دمياط":100,"بورسعيد":100,"الإسماعيلية":100,"السويس":100,"الفيوم":110,"بني سويف":110,"المنيا":110,"أسيوط":110,"سوهاج":110,"قنا":110,"الأقصر":130,"أسوان":130,"الوادي الجديد":150,"الغردقة":130};
-let selectedGovernorate=localStorage.getItem("khbaby-governorate")||"";
 const $=s=>document.querySelector(s);
 function money(n){return n.toLocaleString("ar-EG")+" ج.م"}
 function renderProducts(){
@@ -90,17 +88,10 @@ $("#addFromModal").onclick=()=>{if(selectedProduct.soldOut)return;if(!selectedSi
 function saveCart(){localStorage.setItem("khbaby-cart",JSON.stringify(cart));renderCart()}
 function renderCart(){
  $("#cartCount").textContent=cart.reduce((sum,item)=>sum+(Number(item.quantity)||1),0);
- let subtotal=0;
- if(!cart.length){$("#cartItems").innerHTML='<div style="padding:40px 5px;text-align:center;color:#75818a">السلة فارغة حاليًا 🩵</div>';}
- else {
-  $("#cartItems").innerHTML=cart.map((item,i)=>{let p=products.find(x=>x.id===item.productId);const qty=Number(item.quantity)||1;subtotal+=p.price*qty;return `<div class="cart-item"><img src="${(p.colorImages && p.colorImages[item.color] ? p.colorImages[item.color][0] : p.images[0])}" alt=""><div><h4>${p.name}</h4><small>${item.color ? `اللون: ${item.color}<br>` : ""}المقاس: ${item.size}<br>سعر القطعة: ${money(p.price)}<br>الإجمالي: ${money(p.price*qty)}</small><div class="quantity-control cart-quantity"><button type="button" onclick="changeCartQuantity(${i},-1)">−</button><strong>${qty}</strong><button type="button" onclick="changeCartQuantity(${i},1)">+</button></div></div><button class="remove" onclick="removeItem(${i})">حذف</button></div>`}).join("");
- }
- const governorate=$("#shippingGovernorate");
- if(governorate){governorate.value=selectedGovernorate;governorate.onchange=()=>{selectedGovernorate=governorate.value;localStorage.setItem("khbaby-governorate",selectedGovernorate);renderCart();};}
- const shipping=shippingRates[selectedGovernorate]||0;
- if($("#cartSubtotal"))$("#cartSubtotal").textContent=money(subtotal);
- if($("#shippingCost"))$("#shippingCost").textContent=selectedGovernorate?money(shipping):"اختاري المحافظة";
- $("#cartTotal").textContent=money(subtotal+shipping);
+ if(!cart.length){$("#cartItems").innerHTML='<div style="padding:40px 5px;text-align:center;color:#75818a">السلة فارغة حاليًا 🩵</div>';$(`#cartTotal`).textContent=money(0);return}
+ let total=0;
+ $("#cartItems").innerHTML=cart.map((item,i)=>{let p=products.find(x=>x.id===item.productId);const qty=Number(item.quantity)||1;total+=p.price*qty;return `<div class="cart-item"><img src="${(p.colorImages && p.colorImages[item.color] ? p.colorImages[item.color][0] : p.images[0])}" alt=""><div><h4>${p.name}</h4><small>${item.color ? `اللون: ${item.color}<br>` : ""}المقاس: ${item.size}<br>سعر القطعة: ${money(p.price)}<br>الإجمالي: ${money(p.price*qty)}</small><div class="quantity-control cart-quantity"><button type="button" onclick="changeCartQuantity(${i},-1)">−</button><strong>${qty}</strong><button type="button" onclick="changeCartQuantity(${i},1)">+</button></div></div><button class="remove" onclick="removeItem(${i})">حذف</button></div>`}).join("");
+ $("#cartTotal").textContent=money(total)
 }
 function removeItem(i){cart.splice(i,1);saveCart()}
 function openCart(){$("#cartDrawer").classList.add("open");$("#overlay").style.display="block";renderCart()}
@@ -110,10 +101,8 @@ $("#openCart").onclick=openCart;$("#closeCart").onclick=closeCart;$("#overlay").
 document.querySelector("[data-close]").onclick=closeProduct;
 $("#checkout").onclick=()=>{
  if(!cart.length)return alert("السلة فارغة");
- if(!selectedGovernorate || !shippingRates[selectedGovernorate])return alert("من فضلك اختاري المحافظة لحساب تكلفة الشحن");
- const shipping=shippingRates[selectedGovernorate];
  if(typeof fbq==="function") {
-   const checkoutValue=cart.reduce((sum,item)=>sum+products.find(p=>p.id===item.productId).price*(Number(item.quantity)||1),0)+shipping;
+   const checkoutValue=cart.reduce((sum,item)=>sum+products.find(p=>p.id===item.productId).price*(Number(item.quantity)||1),0);
    fbq('track','InitiateCheckout',{
      content_ids:cart.map(item=>String(item.productId)),
      content_type:'product',
@@ -125,7 +114,7 @@ $("#checkout").onclick=()=>{
  let lines=["مرحبًا KH Baby 👋","أريد تأكيد الطلب:",""];
  cart.forEach((item,i)=>{let p=products.find(x=>x.id===item.productId);lines.push(`${i+1}. ${p.name} — ${item.color ? `اللون ${item.color} — ` : ""}المقاس ${item.size} — الكمية ${Number(item.quantity)||1} — سعر القطعة ${money(p.price)} — الإجمالي ${money(p.price*(Number(item.quantity)||1))}`)});
  let total=cart.reduce((s,item)=>s+products.find(p=>p.id===item.productId).price*(Number(item.quantity)||1),0);
- lines.push("",`سعر المنتجات: ${money(total)}`,`المحافظة: ${selectedGovernorate}`,`الشحن: ${money(shipping)}`,`الإجمالي شامل الشحن: ${money(total+shipping)}`,"","الاسم:","العنوان بالتفصيل:","رقم الهاتف:");
+ lines.push("",`الإجمالي: ${money(total)}`,"","الاسم:","المحافظة:","العنوان:","رقم الهاتف:");
  location.href="https://wa.me/201275472977?text="+encodeURIComponent(lines.join("\n"));
 };
 
