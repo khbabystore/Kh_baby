@@ -3,18 +3,21 @@ const products = [
 {id:2,name:"سلوبت جبردين شورت BEA",subtitle:"سلوبت شورت + اندر شيرت",price:350,originalPrice:450,color:"كريمي",sizes:["2 سنوات", "3 سنوات", "4 سنوات"],images:["assets/product-2-1.jpg", "assets/product-2-2.jpg"]},
 {id:3,name:"سلوبت جبردين سنابل",subtitle:"سلوبت طويل + اندر شيرت",price:400,originalPrice:500,color:"كريمي",sizes:["2 سنوات", "3 سنوات", "4 سنوات"],images:["assets/product-3-1.jpg", "assets/product-3-2.jpg"]},
 {id:4,name:"سلوبت جبردين الحيوانات اللطيفة",subtitle:"سلوبت طويل + اندر شيرت",price:400,originalPrice:500,color:"كريمي",sizes:["2 سنوات", "3 سنوات", "4 سنوات"],images:["assets/product-4-1.jpg", "assets/product-4-2.jpg"]},
-{id:5,name:"سلوبت فرو أحمر دبدوب",subtitle:"سلوبت فرو ناعم بتطريز الدب الأنيق",price:280,originalPrice:350,color:"أحمر",sizes:["0-6 شهور", "6-12 شهر", "12-24 شهر"],images:["assets/product-5-1.jpg", "assets/product-5-2.jpg"]},
-{id:6,name:"سلوبت فرو أحمر رجل الثلج",subtitle:"سلوبت فرو ناعم بتطريز رجل الثلج",price:280,originalPrice:350,color:"أحمر",sizes:["0-6 شهور", "6-12 شهر", "12-24 شهر"],images:["assets/product-6-1.jpg", "assets/product-6-2.jpg"]},
-{id:7,name:"سلوبت فرو بينك النجمة",subtitle:"سلوبت فرو ناعم بشكل نجمة رقيق",price:240,originalPrice:300,color:"بينك",sizes:["0-6 شهور", "6-12 شهر"],images:["assets/product-7-1.jpg", "assets/product-7-2.jpg"]},
-{id:8,name:"سلوبت فرو بيبي بلو النجمة",subtitle:"سلوبت فرو ناعم بشكل نجمة رقيق",price:240,originalPrice:300,color:"بيبي بلو",sizes:["0-6 شهور", "6-12 شهر"],images:["assets/product-8-1.jpg", "assets/product-8-2.jpg"]},
-{id:9,name:"ترنج دبدوب بجيب",subtitle:"ترنج بيبي ميلتون قطن 100%",price:320,originalPrice:400,color:"زيتي - بني - كحلي",colors:["زيتي","بني","كحلي"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/winter-bear-olive.jpg","assets/winter-bear-brown.jpg","assets/winter-bear-navy.jpg"],soldOut:true},
-{id:10,name:"ترنج ماشروم كشكشة",subtitle:"ترنج ميلتون قطن 100%",price:320,originalPrice:400,color:"أحمر - لافندر - سيمون",colors:["أحمر","لافندر","سيمون"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/winter-mushroom-red.jpg","assets/winter-mushroom-lavender.jpg","assets/winter-mushroom-simon.jpg"],soldOut:true},
-{id:11,name:"سلوبت فرو الأرنب",subtitle:"سلوبت فرو ناعم بتطريزة الأرنب",price:280,originalPrice:350,color:"أبيض - بيبي بلو - بيبي بينك",colors:["أبيض","بيبي بلو","بيبي بينك"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/bunny-white-combo.jpg","assets/bunny-white-front.jpg","assets/bunny-white-back.jpg"],colorImages:{"أبيض":["assets/bunny-white-combo.jpg","assets/bunny-white-front.jpg","assets/bunny-white-back.jpg"],"بيبي بلو":["assets/bunny-blue-combo.jpg","assets/bunny-blue-front.jpg","assets/bunny-blue-back.jpg"],"بيبي بينك":["assets/bunny-pink-combo.jpg","assets/bunny-pink-front.jpg","assets/bunny-pink-back.jpg"]}},
-{id:12,name:"سلوبت فرو الدبدوب",subtitle:"سلوبت فرو ناعم بتطريزة الدبدوب",price:280,originalPrice:350,color:"أبيض - بيبي بلو - بيبي بينك",colors:["أبيض","بيبي بلو","بيبي بينك"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/teddy-white-combo.jpg","assets/teddy-white-front.jpg","assets/teddy-white-back.jpg"],colorImages:{"أبيض":["assets/teddy-white-combo.jpg","assets/teddy-white-front.jpg","assets/teddy-white-back.jpg"],"بيبي بلو":["assets/teddy-blue-combo.jpg","assets/teddy-blue-front.jpg","assets/teddy-blue-back.jpg"],"بيبي بينك":["assets/teddy-pink-combo.jpg","assets/teddy-pink-front.jpg","assets/teddy-pink-back.jpg"]}}
+{id:5,name:"سلوبت فرو أحمر دبدوب",subtitle:"سلوبت فرو ناعم بتطريز الدب الأنيق",price:300,originalPrice:380,color:"أحمر",sizes:["0-6 شهور", "6-12 شهر", "12-24 شهر"],images:["assets/product-5-1.jpg", "assets/product-5-2.jpg"]},
+{id:6,name:"سلوبت فرو أحمر رجل الثلج",subtitle:"سلوبت فرو ناعم بتطريز رجل الثلج",price:300,originalPrice:380,color:"أحمر",sizes:["0-6 شهور", "6-12 شهر", "12-24 شهر"],images:["assets/product-6-1.jpg", "assets/product-6-2.jpg"]},
+{id:7,name:"سلوبت فرو بينك النجمة",subtitle:"سلوبت فرو ناعم بشكل نجمة رقيق",price:260,originalPrice:325,color:"بينك",sizes:["0-6 شهور", "6-12 شهر"],images:["assets/product-7-1.jpg", "assets/product-7-2.jpg"]},
+{id:8,name:"سلوبت فرو بيبي بلو النجمة",subtitle:"سلوبت فرو ناعم بشكل نجمة رقيق",price:260,originalPrice:325,color:"بيبي بلو",sizes:["0-6 شهور", "6-12 شهر"],images:["assets/product-8-1.jpg", "assets/product-8-2.jpg"]},
+{id:9,name:"ترنج دبدوب بجيب",subtitle:"ترنج بيبي ميلتون قطن 100%",price:360,originalPrice:450,color:"زيتي - بني - كحلي",colors:["زيتي","بني","كحلي"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/winter-bear-olive.jpg","assets/winter-bear-brown.jpg","assets/winter-bear-navy.jpg"],soldOut:true},
+{id:10,name:"ترنج ماشروم كشكشة",subtitle:"ترنج ميلتون قطن 100%",price:360,originalPrice:450,color:"أحمر - لافندر - سيمون",colors:["أحمر","لافندر","سيمون"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/winter-mushroom-red.jpg","assets/winter-mushroom-lavender.jpg","assets/winter-mushroom-simon.jpg"],soldOut:true},
+{id:11,name:"سلوبت فرو الأرنب",subtitle:"سلوبت فرو ناعم بتطريزة الأرنب",price:300,originalPrice:380,color:"أبيض - بيبي بلو - بيبي بينك",colors:["أبيض","بيبي بلو","بيبي بينك"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/bunny-white-combo.jpg","assets/bunny-white-front.jpg","assets/bunny-white-back.jpg"],colorImages:{"أبيض":["assets/bunny-white-combo.jpg","assets/bunny-white-front.jpg","assets/bunny-white-back.jpg"],"بيبي بلو":["assets/bunny-blue-combo.jpg","assets/bunny-blue-front.jpg","assets/bunny-blue-back.jpg"],"بيبي بينك":["assets/bunny-pink-combo.jpg","assets/bunny-pink-front.jpg","assets/bunny-pink-back.jpg"]}},
+{id:12,name:"سلوبت فرو الدبدوب",subtitle:"سلوبت فرو ناعم بتطريزة الدبدوب",price:300,originalPrice:380,color:"أبيض - بيبي بلو - بيبي بينك",colors:["أبيض","بيبي بلو","بيبي بينك"],sizes:["0-6 شهور","6-12 شهر","12-24 شهر"],images:["assets/teddy-white-combo.jpg","assets/teddy-white-front.jpg","assets/teddy-white-back.jpg"],colorImages:{"أبيض":["assets/teddy-white-combo.jpg","assets/teddy-white-front.jpg","assets/teddy-white-back.jpg"],"بيبي بلو":["assets/teddy-blue-combo.jpg","assets/teddy-blue-front.jpg","assets/teddy-blue-back.jpg"],"بيبي بينك":["assets/teddy-pink-combo.jpg","assets/teddy-pink-front.jpg","assets/teddy-pink-back.jpg"]}}
 ];
 let cart=JSON.parse(localStorage.getItem("khbaby-cart")||"[]").map(item=>({...item, quantity:Math.max(1,Number(item.quantity)||1)})), selectedProduct=null, selectedSize=null, selectedColor=null, selectedQuantity=1;
+const shippingRates={"القاهرة":60,"الجيزة":60,"الإسكندرية":75,"القليوبية":75,"المنوفية":75,"الغربية":75,"الدقهلية":75,"كفر الشيخ":75,"الشرقية":75,"البحيرة":75,"دمياط":80,"بورسعيد":80,"الإسماعيلية":80,"السويس":80,"الفيوم":90,"بني سويف":90,"المنيا":90,"أسيوط":90,"سوهاج":90,"قنا":90,"الأقصر":110,"أسوان":110,"الوادي الجديد":130,"الغردقة":110};
+let selectedGovernorate=localStorage.getItem("khbaby-governorate")||"";
 const $=s=>document.querySelector(s);
 function money(n){return n.toLocaleString("ar-EG")+" ج.م"}
+function discountPercent(p){return p.originalPrice?Math.round((1-p.price/p.originalPrice)*100):0}
 function renderProducts(){
  const grid=$("#productGrid");
  if(!grid) return;
@@ -23,7 +26,7 @@ function renderProducts(){
  const countLabel=document.querySelector(".count-label");
  if(countLabel && collection) countLabel.textContent=`${visibleProducts.length} منتجات`;
  grid.innerHTML=visibleProducts.map(p=>`<article class="product">
-${p.id>=5 && p.originalPrice ? `<span class="sale-badge">SALE 20% OFF</span>` : ""}<img src="${p.images[0]}" alt="${p.name}">
+${p.id>=5 && p.originalPrice ? `<span class="sale-badge">خصم ${discountPercent(p)}%</span>` : ""}<img src="${p.images[0]}" alt="${p.name}">
 <div class="pbody"><h3>${p.name}</h3><p>${p.subtitle} • ${p.color}</p><div class="pfoot"><span class="price">${p.originalPrice ? `<del>${money(p.originalPrice)}</del> ` : ""}${money(p.price)}</span><button class="view" onclick="openProduct(${p.id})">التفاصيل</button></div></div></article>`).join("");
 }
 function renderFeaturedProducts(){
@@ -31,7 +34,7 @@ function renderFeaturedProducts(){
  const scroller=$("#featuredScroller");
  if(!track || !scroller) return;
  track.innerHTML=products.map(p=>`<article class="product featured-product">
-${p.id>=5 && p.originalPrice ? `<span class="sale-badge">SALE 20% OFF</span>` : ""}<img src="${p.images[0]}" alt="${p.name}" loading="lazy">
+${p.id>=5 && p.originalPrice ? `<span class="sale-badge">خصم ${discountPercent(p)}%</span>` : ""}<img src="${p.images[0]}" alt="${p.name}" loading="lazy">
 <div class="pbody"><h3>${p.name}</h3><p>${p.subtitle} • ${p.color}</p><div class="pfoot"><span class="price">${p.originalPrice ? `<del>${money(p.originalPrice)}</del> ` : ""}${money(p.price)}</span><button class="view" onclick="openProduct(${p.id})">التفاصيل</button></div></div></article>`).join("");
  let autoTimer=null;
  const pause=()=>{if(autoTimer){clearInterval(autoTimer);autoTimer=null;}};
@@ -88,10 +91,17 @@ $("#addFromModal").onclick=()=>{if(selectedProduct.soldOut)return;if(!selectedSi
 function saveCart(){localStorage.setItem("khbaby-cart",JSON.stringify(cart));renderCart()}
 function renderCart(){
  $("#cartCount").textContent=cart.reduce((sum,item)=>sum+(Number(item.quantity)||1),0);
- if(!cart.length){$("#cartItems").innerHTML='<div style="padding:40px 5px;text-align:center;color:#75818a">السلة فارغة حاليًا 🩵</div>';$(`#cartTotal`).textContent=money(0);return}
- let total=0;
- $("#cartItems").innerHTML=cart.map((item,i)=>{let p=products.find(x=>x.id===item.productId);const qty=Number(item.quantity)||1;total+=p.price*qty;return `<div class="cart-item"><img src="${(p.colorImages && p.colorImages[item.color] ? p.colorImages[item.color][0] : p.images[0])}" alt=""><div><h4>${p.name}</h4><small>${item.color ? `اللون: ${item.color}<br>` : ""}المقاس: ${item.size}<br>سعر القطعة: ${money(p.price)}<br>الإجمالي: ${money(p.price*qty)}</small><div class="quantity-control cart-quantity"><button type="button" onclick="changeCartQuantity(${i},-1)">−</button><strong>${qty}</strong><button type="button" onclick="changeCartQuantity(${i},1)">+</button></div></div><button class="remove" onclick="removeItem(${i})">حذف</button></div>`}).join("");
- $("#cartTotal").textContent=money(total)
+ let subtotal=0;
+ if(!cart.length){$("#cartItems").innerHTML='<div style="padding:40px 5px;text-align:center;color:#75818a">السلة فارغة حاليًا 🩵</div>';}
+ else {
+  $("#cartItems").innerHTML=cart.map((item,i)=>{let p=products.find(x=>x.id===item.productId);const qty=Number(item.quantity)||1;subtotal+=p.price*qty;return `<div class="cart-item"><img src="${(p.colorImages && p.colorImages[item.color] ? p.colorImages[item.color][0] : p.images[0])}" alt=""><div><h4>${p.name}</h4><small>${item.color ? `اللون: ${item.color}<br>` : ""}المقاس: ${item.size}<br>سعر القطعة: ${money(p.price)}<br>الإجمالي: ${money(p.price*qty)}</small><div class="quantity-control cart-quantity"><button type="button" onclick="changeCartQuantity(${i},-1)">−</button><strong>${qty}</strong><button type="button" onclick="changeCartQuantity(${i},1)">+</button></div></div><button class="remove" onclick="removeItem(${i})">حذف</button></div>`}).join("");
+ }
+ const governorate=$("#shippingGovernorate");
+ if(governorate){governorate.value=selectedGovernorate;governorate.onchange=()=>{selectedGovernorate=governorate.value;localStorage.setItem("khbaby-governorate",selectedGovernorate);renderCart();};}
+ const shipping=shippingRates[selectedGovernorate]||0;
+ if($("#cartSubtotal"))$("#cartSubtotal").textContent=money(subtotal);
+ if($("#shippingCost"))$("#shippingCost").textContent=selectedGovernorate?money(shipping):"اختاري المحافظة";
+ $("#cartTotal").textContent=money(subtotal+shipping);
 }
 function removeItem(i){cart.splice(i,1);saveCart()}
 function openCart(){$("#cartDrawer").classList.add("open");$("#overlay").style.display="block";renderCart()}
@@ -101,8 +111,10 @@ $("#openCart").onclick=openCart;$("#closeCart").onclick=closeCart;$("#overlay").
 document.querySelector("[data-close]").onclick=closeProduct;
 $("#checkout").onclick=()=>{
  if(!cart.length)return alert("السلة فارغة");
+ if(!selectedGovernorate || !shippingRates[selectedGovernorate])return alert("من فضلك اختاري المحافظة لحساب تكلفة الشحن");
+ const shipping=shippingRates[selectedGovernorate];
  if(typeof fbq==="function") {
-   const checkoutValue=cart.reduce((sum,item)=>sum+products.find(p=>p.id===item.productId).price*(Number(item.quantity)||1),0);
+   const checkoutValue=cart.reduce((sum,item)=>sum+products.find(p=>p.id===item.productId).price*(Number(item.quantity)||1),0)+shipping;
    fbq('track','InitiateCheckout',{
      content_ids:cart.map(item=>String(item.productId)),
      content_type:'product',
@@ -114,7 +126,7 @@ $("#checkout").onclick=()=>{
  let lines=["مرحبًا KH Baby 👋","أريد تأكيد الطلب:",""];
  cart.forEach((item,i)=>{let p=products.find(x=>x.id===item.productId);lines.push(`${i+1}. ${p.name} — ${item.color ? `اللون ${item.color} — ` : ""}المقاس ${item.size} — الكمية ${Number(item.quantity)||1} — سعر القطعة ${money(p.price)} — الإجمالي ${money(p.price*(Number(item.quantity)||1))}`)});
  let total=cart.reduce((s,item)=>s+products.find(p=>p.id===item.productId).price*(Number(item.quantity)||1),0);
- lines.push("",`الإجمالي: ${money(total)}`,"","الاسم:","المحافظة:","العنوان:","رقم الهاتف:");
+ lines.push("",`سعر المنتجات: ${money(total)}`,`المحافظة: ${selectedGovernorate}`,`الشحن: ${money(shipping)}`,`الإجمالي شامل الشحن: ${money(total+shipping)}`,"","تنبيه: في حالة عدم الاستلام يتحمل العميل مصاريف الشحن + 20 جنيه مصاريف شحن مرتجع.","","الاسم:","العنوان بالتفصيل:","رقم الهاتف:");
  location.href="https://wa.me/201275472977?text="+encodeURIComponent(lines.join("\n"));
 };
 

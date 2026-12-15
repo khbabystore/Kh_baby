@@ -1,5 +1,5 @@
 @import url('https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Playfair+Display:wght@600&display=swap');
-:root{--gold:#caa650;--gold2:#e3c77d;--blue:#6ea9d8;--pink:#eeb8be;--ink:#26333b;--muted:#75818a;--cream:#fbfaf6;--line:#eee8dc}
+:root{--gold:#9b637c;--gold2:#d9b5c5;--blue:#8c9db6;--pink:#f0dce3;--ink:#513849;--muted:#897986;--cream:#fff9f8;--line:#f0e3e8}
 *{box-sizing:border-box}html{scroll-behavior:smooth}body{margin:0;background:var(--cream);color:var(--ink);font-family:Cairo,Arial,sans-serif}.container{width:min(1160px,92%);margin:auto}
 .top{position:sticky;top:0;z-index:20;background:rgba(251,250,246,.94);backdrop-filter:blur(12px);border-bottom:1px solid var(--line)}
 .nav{height:76px;display:flex;align-items:center;gap:30px}.brand{display:flex;align-items:center;gap:8px;text-decoration:none;color:var(--ink);font-weight:800}.brand img{width:52px;height:52px;object-fit:cover;border-radius:50%;border:2px solid #fff;box-shadow:0 4px 16px #00000012}.brand span{font-size:19px}nav{display:flex;gap:24px;margin:auto}nav a{color:var(--ink);text-decoration:none;font-size:14px}nav a:hover{color:var(--gold)}
@@ -55,3 +55,52 @@ footer{border-top:1px solid var(--line);padding:25px 0;color:var(--muted);font-s
 .product{position:relative}
 .sale-badge{position:absolute;top:12px;right:12px;z-index:2;background:#c83d45;color:#fff;padding:7px 11px;border-radius:999px;font-size:11px;font-weight:900;letter-spacing:.3px;box-shadow:0 4px 12px #0002}
 .winter-sale-banner{display:inline-flex;align-items:center;gap:8px;background:#fff0f0;color:#b52f3b;border:1px solid #f2c4c8;border-radius:999px;padding:8px 14px;font-weight:900;font-size:13px;margin:10px 0 14px}
+
+/* Governorate-based shipping */
+.shipping-select{width:100%;margin:8px 0 14px;padding:12px;border:1px solid var(--line);border-radius:10px;background:#fff;color:var(--ink);font:inherit}
+.drawer-foot>label{display:block;font-weight:700;font-size:14px}
+.drawer-foot .total{font-size:15px;margin-bottom:10px}
+.drawer-foot .total:last-of-type{font-size:18px;font-weight:800}
+
+/* KH Baby elegant blush storefront direction */
+body{background:#fff9f8;color:var(--ink)}
+.top{background:rgba(255,249,248,.94);border-bottom-color:#f0e3e8}
+.brand span{letter-spacing:.2px;color:#70465d}
+.cart-btn{border-color:#e4c8d4;color:#70465d}
+.cart-btn b{background:#a65f7d}
+.hero-elegant{padding:48px 0 52px;background:linear-gradient(120deg,#fff8f8 0%,#f9eaf0 54%,#f5edf1 100%);overflow:hidden}
+.hero-elegant .hero-grid{grid-template-columns:1fr 1.05fr;gap:54px}
+.hero-copy{padding:18px 0}.hero-copy .eyebrow{color:#a36b85;letter-spacing:1.5px}
+.hero-elegant h1{color:#58394b;font-size:clamp(42px,5.5vw,68px);line-height:1.15}
+.hero-elegant h1 em{font-family:inherit;color:#b56f8d}
+.hero-elegant p{font-size:16px;color:#826f7b}
+.hero-actions{display:flex;align-items:center;gap:18px;flex-wrap:wrap;margin-top:22px}
+.hero-elegant .primary{background:linear-gradient(135deg,#a96b86,#824d68);box-shadow:0 10px 25px #a96b862c;border-radius:999px}
+.secondary-link{color:#87566f;text-decoration:none;font-weight:800;font-size:14px}
+.hero-trust{display:flex;gap:16px;flex-wrap:wrap;margin-top:28px;color:#927486;font-size:12px;font-weight:700}
+.hero-rack{position:relative;background:linear-gradient(145deg,#fff,#f5e4eb);border:1px solid #f0dce4;border-radius:30px;padding:24px 22px 18px;box-shadow:0 22px 55px #80546a1c;min-height:350px;display:flex;flex-direction:column;justify-content:space-between}
+.hero-rack:before{content:"";position:absolute;inset:14px;border:1px solid #ead2dc;border-radius:22px;pointer-events:none}
+.rack-heading,.rack-caption{position:relative;z-index:1;text-align:center;color:#70465d}.rack-heading span{display:block;font-family:Georgia,serif;font-size:28px;font-weight:800;letter-spacing:2px}.rack-heading b{display:block;font-size:13px;color:#a36b85;letter-spacing:1.4px}
+.rack-products{position:relative;z-index:1;display:flex;align-items:center;justify-content:center;gap:14px;padding:15px 8px}
+.rack-products img{width:29%;max-width:190px;aspect-ratio:3/4;object-fit:cover;border-radius:18px;background:#fff;box-shadow:0 12px 28px #6d43541c;border:5px solid #fff;transform:rotate(-2deg)}
+.rack-products img:nth-child(2){transform:translateY(-12px) rotate(1deg)}.rack-products img:nth-child(3){transform:rotate(3deg)}
+.rack-caption{font-size:14px;font-weight:800}.rack-caption span{color:#c37b99;font-size:20px}
+.section-head h2,.about h2,.contact h2{color:#624356}
+.collection-card{border-radius:28px;box-shadow:0 16px 42px #81556b1c}.collection-copy b{color:#81536a}
+.product{border-color:#f0e3e8;border-radius:22px;box-shadow:0 9px 28px #80546a0d}.product:hover{box-shadow:0 18px 38px #80546a18}
+.sale-badge{background:#b95f7e;letter-spacing:0}
+.view{border-color:#e8d0da;background:#fff5f8;color:#87566f}
+.price,.price strong{color:#a65f7d}
+.featured-scroller{scrollbar-color:#d9b5c5 transparent}
+.about-box,.contact-box{border-color:#f0e3e8;border-radius:28px;background:#fff}
+.contact-box{background:linear-gradient(135deg,#fff,#f9edf2)}
+.policy-strip{display:grid;grid-template-columns:repeat(3,1fr);gap:12px;padding:0 0 28px}
+.policy-strip>div{display:flex;flex-direction:column;align-items:center;text-align:center;gap:5px;padding:17px 12px;background:#fff;border:1px solid #f0e3e8;border-radius:18px}
+.policy-icon{width:34px;height:34px;border-radius:50%;display:grid;place-items:center;background:#faedf2;color:#a65f7d;font-size:20px;font-weight:900}
+.policy-strip strong{font-size:13px;color:#69465a}.policy-strip small{font-size:11px;color:#927f8b}
+.return-policy{background:#fff4f6;border:1px solid #f0d5df;color:#8d536b;padding:10px 12px;border-radius:12px;font-size:12px;line-height:1.8;margin:10px 0}
+.shipping-select{border-color:#ead7df;background:#fffafb}.drawer-foot .total:last-of-type{color:#70465d}
+.whatsapp{background:#269d68}
+footer{border-top-color:#f0e3e8;background:#fffdfd}
+@media(max-width:850px){.hero-elegant .hero-grid{grid-template-columns:1fr;gap:28px}.hero-copy{text-align:center}.hero-actions,.hero-trust{justify-content:center}.hero-rack{min-height:300px}.policy-strip{grid-template-columns:1fr}}
+@media(max-width:480px){.hero-elegant{padding:34px 0 40px}.hero-rack{padding:20px 14px 16px;min-height:260px;border-radius:24px}.rack-products{gap:8px}.rack-products img{border-width:3px;border-radius:13px}.hero-trust{gap:8px;font-size:11px}.hero-elegant p{font-size:14px}.hero-actions{gap:12px}.policy-strip{padding-bottom:18px}}

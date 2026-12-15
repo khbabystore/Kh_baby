@@ -40,15 +40,24 @@ src="https://www.facebook.com/tr?id=1581676933639511&ev=PageView&noscript=1"
 </header>
 
 <main>
-<section class="hero" id="home">
+<section class="hero hero-elegant" id="home">
   <div class="container hero-grid">
-    <div>
-      <span class="eyebrow">BABY CLOTHING</span>
-      <h1>أناقة صغيرة<br><em>بلمسة حُب</em> 🩵</h1>
-      <p>اختيارات لطيفة ومريحة لأطفالكم، بتفاصيل ناعمة وتصميمات تناسب كل لحظة.</p>
-      <a href="#collections" class="primary">تسوقي الآن</a>
+    <div class="hero-copy">
+      <span class="eyebrow">KH BABY · LITTLE MOMENTS, BIG LOVE</span>
+      <h1>كل قطعة<br><em>حكاية حب</em> ♡</h1>
+      <p>اختاري لطفلك قطعًا ناعمة بتفاصيل لطيفة، وخامات مريحة لكل يوم.</p>
+      <div class="hero-actions"><a href="winter.html" class="primary">تسوقي كولكشن الشتاء</a><a href="#collections" class="secondary-link">اكتشفي المجموعات</a></div>
+      <div class="hero-trust"><span>♡ خامات مريحة</span><span>♡ اختيارات مميزة</span><span>♡ شحن للمحافظات</span></div>
     </div>
-    <div class="hero-card"><img src="assets/hero.jpg" alt="KH Baby"></div>
+    <div class="hero-rack" aria-label="مختارات من منتجات KH Baby">
+      <div class="rack-heading"><span>KH BABY</span><b>Winter Collection</b></div>
+      <div class="rack-products">
+        <img src="assets/product-5-1.jpg" alt="سلوبت فرو أحمر دبدوب">
+        <img src="assets/product-7-1.jpg" alt="سلوبت فرو بينك النجمة">
+        <img src="assets/product-8-1.jpg" alt="سلوبت فرو بيبي بلو النجمة">
+      </div>
+      <div class="rack-caption">قطع صغيرة.. حب كبير <span>♡</span></div>
+    </div>
   </div>
 </section>
 
@@ -83,6 +92,12 @@ src="https://www.facebook.com/tr?id=1581676933639511&ev=PageView&noscript=1"
       <div class="featured-track" id="featuredProducts"></div>
     </div>
   </div>
+</section>
+
+<section class="policy-strip container" aria-label="معلومات الشحن والاستلام">
+  <div><span class="policy-icon">♧</span><strong>شحن لجميع المحافظات</strong><small>اختاري محافظتك لمعرفة تكلفة الشحن</small></div>
+  <div><span class="policy-icon">♡</span><strong>اهتمام بكل تفصيلة</strong><small>منتجات مختارة بعناية لطفلك</small></div>
+  <div><span class="policy-icon">!</span><strong>تنبيه بخصوص الاستلام</strong><small>عدم الاستلام: الشحن + 20 جنيه مرتجع</small></div>
 </section>
 
 <section class="about section" id="about">
@@ -122,7 +137,15 @@ src="https://www.facebook.com/tr?id=1581676933639511&ev=PageView&noscript=1"
   <div class="drawer-head"><h2>سلة المشتريات</h2><button class="close" id="closeCart">×</button></div>
   <div id="cartItems"></div>
   <div class="drawer-foot">
-    <div class="total"><span>الإجمالي</span><strong id="cartTotal">0 ج.م</strong></div>
+    <label for="shippingGovernorate">اختاري المحافظة لحساب الشحن</label>
+    <select id="shippingGovernorate" class="shipping-select">
+      <option value="">اختاري المحافظة</option>
+      <option>القاهرة</option><option>الجيزة</option><option>الإسكندرية</option><option>القليوبية</option><option>المنوفية</option><option>الغربية</option><option>الدقهلية</option><option>كفر الشيخ</option><option>الشرقية</option><option>البحيرة</option><option>دمياط</option><option>بورسعيد</option><option>الإسماعيلية</option><option>السويس</option><option>الفيوم</option><option>بني سويف</option><option>المنيا</option><option>أسيوط</option><option>سوهاج</option><option>قنا</option><option>الأقصر</option><option>أسوان</option><option>الوادي الجديد</option><option>الغردقة</option>
+    </select>
+    <div class="total"><span>سعر المنتجات</span><strong id="cartSubtotal">0 ج.م</strong></div>
+    <div class="total"><span>الشحن</span><strong id="shippingCost">اختاري المحافظة</strong></div>
+    <div class="total"><span>الإجمالي شامل الشحن</span><strong id="cartTotal">0 ج.م</strong></div>
+    <p class="return-policy">تنبيه مهم: في حالة عدم استلام الطلب، يتحمل العميل مصاريف الشحن بالإضافة إلى 20 جنيه مصاريف شحن مرتجع.</p>
     <button class="whatsapp full" id="checkout">إرسال الطلب عبر واتساب</button>
   </div>
 </aside>
