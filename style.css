@@ -104,3 +104,43 @@ body{background:#fff9f8;color:var(--ink)}
 footer{border-top-color:#f0e3e8;background:#fffdfd}
 @media(max-width:850px){.hero-elegant .hero-grid{grid-template-columns:1fr;gap:28px}.hero-copy{text-align:center}.hero-actions,.hero-trust{justify-content:center}.hero-rack{min-height:300px}.policy-strip{grid-template-columns:1fr}}
 @media(max-width:480px){.hero-elegant{padding:34px 0 40px}.hero-rack{padding:20px 14px 16px;min-height:260px;border-radius:24px}.rack-products{gap:8px}.rack-products img{border-width:3px;border-radius:13px}.hero-trust{gap:8px;font-size:11px}.hero-elegant p{font-size:14px}.hero-actions{gap:12px}.policy-strip{padding-bottom:18px}}
+
+
+/* Mobile cart drawer fix: keep checkout visible and scroll long carts */
+.drawer{
+  box-sizing:border-box;
+  height:100vh;
+  height:100dvh;
+  max-height:100dvh;
+  padding-bottom:calc(14px + env(safe-area-inset-bottom, 0px));
+}
+#cartItems{
+  flex:1 1 auto;
+  min-height:0;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+}
+.drawer-foot{
+  flex:0 0 auto;
+  margin-top:0;
+  max-height:55dvh;
+  overflow-y:auto;
+  overscroll-behavior:contain;
+  -webkit-overflow-scrolling:touch;
+  padding-bottom:8px;
+  background:#fff;
+}
+#checkout{
+  display:block;
+  width:100%;
+  position:sticky;
+  bottom:0;
+  z-index:2;
+  margin-bottom:env(safe-area-inset-bottom, 0px);
+}
+@media(max-width:600px){
+  .drawer{padding:16px 16px calc(12px + env(safe-area-inset-bottom, 0px))}
+  .drawer-head{flex:0 0 auto}
+  .drawer-foot{max-height:58dvh}
+}
