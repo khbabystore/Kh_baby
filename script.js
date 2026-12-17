@@ -126,7 +126,7 @@ $("#checkout").onclick=()=>{
  let lines=["مرحبًا KH Baby 👋","أريد تأكيد الطلب:",""];
  cart.forEach((item,i)=>{let p=products.find(x=>x.id===item.productId);lines.push(`${i+1}. ${p.name} — ${item.color ? `اللون ${item.color} — ` : ""}المقاس ${item.size} — الكمية ${Number(item.quantity)||1} — سعر القطعة ${money(p.price)} — الإجمالي ${money(p.price*(Number(item.quantity)||1))}`)});
  let total=cart.reduce((s,item)=>s+products.find(p=>p.id===item.productId).price*(Number(item.quantity)||1),0);
- lines.push("",`سعر المنتجات: ${money(total)}`,`المحافظة: ${selectedGovernorate}`,`الشحن: ${money(shipping)}`,`الإجمالي شامل الشحن: ${money(total+shipping)}`,"","تنبيه: في حالة عدم الاستلام يتحمل العميل مصاريف الشحن + 20 جنيه مصاريف شحن مرتجع.","","الاسم:","العنوان بالتفصيل:","رقم الهاتف:");
+ lines.push("",`سعر المنتجات: ${money(total)}`,`المحافظة: ${selectedGovernorate}`,`الشحن: ${money(shipping)}`,`الإجمالي شامل الشحن: ${money(total+shipping)}`,"","تنبيه: في حالة عدم الاستلام يتحمل العميل مصاريف الشحن فقط.","","الاسم:","العنوان بالتفصيل:","رقم الهاتف:");
  location.href="https://wa.me/201275472977?text="+encodeURIComponent(lines.join("\n"));
 };
 
