@@ -75,7 +75,7 @@
     "id": 5,
     "name": "سلوبت فرو أحمر دبدوب",
     "subtitle": "سلوبت فرو ناعم بتطريز الدب الأنيق",
-    "price": 300,
+    "price": 280,
     "color": "أحمر",
     "sizes": [
       "0-6 شهور",
@@ -87,13 +87,13 @@
       "assets/product-5-1.jpg",
       "assets/product-5-2.jpg"
     ],
-    "originalPrice": 380
+    "originalPrice": 350
   },
   {
     "id": 6,
     "name": "سلوبت فرو أحمر رجل الثلج",
     "subtitle": "سلوبت فرو ناعم بتطريز رجل الثلج",
-    "price": 300,
+    "price": 280,
     "color": "أحمر",
     "sizes": [
       "0-6 شهور",
@@ -105,13 +105,13 @@
       "assets/product-6-1.jpg",
       "assets/product-6-2.jpg"
     ],
-    "originalPrice": 380
+    "originalPrice": 350
   },
   {
     "id": 7,
     "name": "سلوبت فرو بينك النجمة",
     "subtitle": "سلوبت فرو ناعم بشكل نجمة رقيق",
-    "price": 260,
+    "price": 240,
     "color": "بينك",
     "sizes": [
       "0-6 شهور",
@@ -122,13 +122,13 @@
       "assets/product-7-1.jpg",
       "assets/product-7-2.jpg"
     ],
-    "originalPrice": 325
+    "originalPrice": 300
   },
   {
     "id": 8,
     "name": "سلوبت فرو بيبي بلو النجمة",
     "subtitle": "سلوبت فرو ناعم بشكل نجمة رقيق",
-    "price": 260,
+    "price": 240,
     "color": "بيبي بلو",
     "sizes": [
       "0-6 شهور",
@@ -139,7 +139,7 @@
       "assets/product-8-1.jpg",
       "assets/product-8-2.jpg"
     ],
-    "originalPrice": 325
+    "originalPrice": 300
   },
   {
     "id": 9,
@@ -195,7 +195,7 @@
     "id": 11,
     "name": "سلوبت فرو الأرنب",
     "subtitle": "سلوبت فرو ناعم بتطريزة الأرنب",
-    "price": 300,
+    "price": 280,
     "color": "أبيض - بيبي بلو - بيبي بينك",
     "colors": [
       "أبيض",
@@ -230,13 +230,13 @@
         "assets/bunny-pink-back.jpg"
       ]
     },
-    "originalPrice": 380
+    "originalPrice": 350
   },
   {
     "id": 12,
     "name": "سلوبت فرو الدبدوب",
     "subtitle": "سلوبت فرو ناعم بتطريزة الدبدوب",
-    "price": 300,
+    "price": 280,
     "color": "أبيض - بيبي بلو - بيبي بينك",
     "colors": [
       "أبيض",
@@ -271,6 +271,6 @@
         "assets/teddy-pink-back.jpg"
       ]
     },
-    "originalPrice": 380
+    "originalPrice": 350
   }
 ]

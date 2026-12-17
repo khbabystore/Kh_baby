@@ -10,4 +10,5 @@ Meta Pixel:
 - Added PageView, ViewContent, AddToCart, InitiateCheckout, and Contact events.
 - Orders are sent to WhatsApp, so the site cannot confirm a completed/paid purchase automatically. Do not count the WhatsApp checkout click as Purchase.
 
-6) Winter sale: 20% discount applied to products 5–12 only. Original prices are shown crossed out and discounted prices are used in product details, cart totals, WhatsApp order summaries, and Meta Pixel value events.
+6) Winter sale: 20% discount applied to products 5–12. Red and multicolor onesies (products 5, 6, 11, 12): 350 EGP before discount / 280 EGP after discount. Star onesies (products 7, 8): 300 EGP before discount / 240 EGP after discount. Other winter items retain their existing prices. Original prices are shown crossed out and discounted prices are used in product details, cart totals, WhatsApp order summaries, and Meta Pixel value events.
+7) Shipping rates for every governorate have been increased by 20 EGP. The updated rates are used in cart totals and WhatsApp order summaries.
