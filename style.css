@@ -144,3 +144,18 @@ footer{border-top-color:#f0e3e8;background:#fffdfd}
   .drawer-head{flex:0 0 auto}
   .drawer-foot{max-height:58dvh}
 }
+
+
+/* Customer review screenshots */
+.reviews{background:linear-gradient(180deg,#fff9fb 0%,#fff 100%)}
+.reviews-intro{margin:-12px 0 24px;color:var(--muted);line-height:1.9;font-size:14px}
+.reviews-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px;align-items:start}
+.review-thumb{display:block;width:100%;padding:0;border:1px solid #f0e3e8;border-radius:18px;overflow:hidden;background:#f7f3f5;cursor:zoom-in;box-shadow:0 8px 24px #80546a0c;transition:transform .2s,box-shadow .2s}
+.review-thumb:hover{transform:translateY(-3px);box-shadow:0 14px 32px #80546a18}
+.review-thumb img{display:block;width:100%;height:auto;object-fit:contain}
+.review-lightbox{position:fixed;inset:0;z-index:100;background:#171419ed;display:none;align-items:center;justify-content:center;padding:24px}
+.review-lightbox.show{display:flex}
+.review-lightbox>img{max-width:min(100%,1100px);max-height:88dvh;width:auto;height:auto;object-fit:contain;border-radius:12px;box-shadow:0 20px 70px #0008}
+.review-lightbox-close{position:absolute;top:16px;right:16px;width:44px;height:44px;border:0;border-radius:50%;background:#fff;color:#513849;font-size:30px;line-height:1;cursor:pointer}
+@media(max-width:850px){.reviews-grid{grid-template-columns:repeat(2,minmax(0,1fr));gap:12px}}
+@media(max-width:480px){.reviews-grid{grid-template-columns:1fr;gap:14px}.review-thumb{border-radius:14px}.review-lightbox{padding:12px}.review-lightbox>img{max-height:86dvh}}

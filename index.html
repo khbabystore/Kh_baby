@@ -32,6 +32,7 @@ src="https://www.facebook.com/tr?id=1581676933639511&ev=PageView&noscript=1"
     <nav>
       <a href="#home">الرئيسية</a>
       <a href="#collections">المجموعات</a>
+      <a href="#reviews">آراء العملاء</a>
       <a href="#about">عن KH Baby</a>
       <a href="#contact">تواصل معنا</a>
     </nav>
@@ -94,6 +95,28 @@ src="https://www.facebook.com/tr?id=1581676933639511&ev=PageView&noscript=1"
   </div>
 </section>
 
+<section class="reviews section" id="reviews">
+  <div class="container">
+    <div class="section-head">
+      <div><span class="eyebrow">REAL LOVE · REAL REVIEWS</span><h2>آراء عملائنا ♡</h2></div>
+      <span class="count-label">سعادتكم أحلى تقييم لينا</span>
+    </div>
+    <p class="reviews-intro">رسائل حقيقية من عملائنا بعد استلام الأوردرات. شكرًا لثقتكم في KH Baby ♡</p>
+    <div class="reviews-grid" aria-label="صور آراء العملاء">
+      <button class="review-thumb" type="button" data-review="assets/reviews/review-01.jpeg" aria-label="عرض رأي العميل رقم 1"><img src="assets/reviews/review-01.jpeg" alt="رأي أحد عملاء KH Baby رقم 1" loading="lazy"></button>
+      <button class="review-thumb" type="button" data-review="assets/reviews/review-02.jpeg" aria-label="عرض رأي العميل رقم 2"><img src="assets/reviews/review-02.jpeg" alt="رأي أحد عملاء KH Baby رقم 2" loading="lazy"></button>
+      <button class="review-thumb" type="button" data-review="assets/reviews/review-03.jpeg" aria-label="عرض رأي العميل رقم 3"><img src="assets/reviews/review-03.jpeg" alt="رأي أحد عملاء KH Baby رقم 3" loading="lazy"></button>
+      <button class="review-thumb" type="button" data-review="assets/reviews/review-04.jpeg" aria-label="عرض رأي العميل رقم 4"><img src="assets/reviews/review-04.jpeg" alt="رأي أحد عملاء KH Baby رقم 4" loading="lazy"></button>
+      <button class="review-thumb" type="button" data-review="assets/reviews/review-05.jpeg" aria-label="عرض رأي العميل رقم 5"><img src="assets/reviews/review-05.jpeg" alt="رأي أحد عملاء KH Baby رقم 5" loading="lazy"></button>
+      <button class="review-thumb" type="button" data-review="assets/reviews/review-06.jpeg" aria-label="عرض رأي العميل رقم 6"><img src="assets/reviews/review-06.jpeg" alt="رأي أحد عملاء KH Baby رقم 6" loading="lazy"></button>
+      <button class="review-thumb" type="button" data-review="assets/reviews/review-07.jpeg" aria-label="عرض رأي العميل رقم 7"><img src="assets/reviews/review-07.jpeg" alt="رأي أحد عملاء KH Baby رقم 7" loading="lazy"></button>
+      <button class="review-thumb" type="button" data-review="assets/reviews/review-08.jpeg" aria-label="عرض رأي العميل رقم 8"><img src="assets/reviews/review-08.jpeg" alt="رأي أحد عملاء KH Baby رقم 8" loading="lazy"></button>
+      <button class="review-thumb" type="button" data-review="assets/reviews/review-09.jpeg" aria-label="عرض رأي العميل رقم 9"><img src="assets/reviews/review-09.jpeg" alt="رأي أحد عملاء KH Baby رقم 9" loading="lazy"></button>
+      <button class="review-thumb" type="button" data-review="assets/reviews/review-10.jpeg" aria-label="عرض رأي العميل رقم 10"><img src="assets/reviews/review-10.jpeg" alt="رأي أحد عملاء KH Baby رقم 10" loading="lazy"></button>
+    </div>
+  </div>
+</section>
+
 <section class="policy-strip container" aria-label="معلومات الشحن والاستلام">
   <div><span class="policy-icon">♧</span><strong>شحن لجميع المحافظات</strong><small>اختاري محافظتك لمعرفة تكلفة الشحن</small></div>
   <div><span class="policy-icon">♡</span><strong>اهتمام بكل تفصيلة</strong><small>منتجات مختارة بعناية لطفلك</small></div>
@@ -133,6 +156,11 @@ src="https://www.facebook.com/tr?id=1581676933639511&ev=PageView&noscript=1"
   </div>
 </div>
 
+<div class="review-lightbox" id="reviewLightbox" aria-hidden="true" role="dialog" aria-modal="true" aria-label="صورة رأي العميل">
+  <button class="review-lightbox-close" type="button" aria-label="إغلاق">×</button>
+  <img id="reviewLightboxImage" src="" alt="رأي عميل KH Baby">
+</div>
+
 <aside class="drawer" id="cartDrawer">
   <div class="drawer-head"><h2>سلة المشتريات</h2><button class="close" id="closeCart">×</button></div>
   <div id="cartItems"></div>
@@ -151,6 +179,23 @@ src="https://www.facebook.com/tr?id=1581676933639511&ev=PageView&noscript=1"
 </aside>
 <div class="overlay" id="overlay"></div>
 <a class="wa-float" target="_blank" rel="noopener" href="https://wa.me/201275472977">واتساب</a>
+<script>
+(() => {
+  const box = document.getElementById('reviewLightbox');
+  const image = document.getElementById('reviewLightboxImage');
+  const close = () => { box.classList.remove('show'); box.setAttribute('aria-hidden', 'true'); image.src = ''; };
+  document.querySelectorAll('.review-thumb').forEach(button => {
+    button.addEventListener('click', () => {
+      image.src = button.dataset.review;
+      box.classList.add('show');
+      box.setAttribute('aria-hidden', 'false');
+    });
+  });
+  box.querySelector('.review-lightbox-close').addEventListener('click', close);
+  box.addEventListener('click', event => { if (event.target === box) close(); });
+  document.addEventListener('keydown', event => { if (event.key === 'Escape' && box.classList.contains('show')) close(); });
+})();
+</script>
 <script src="script.js"></script>
 </body>
 </html>
